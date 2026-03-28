@@ -155,10 +155,10 @@ export function TrialDetailsDrawer({
                   <div className="text-sm font-medium text-slate-900">Inclusion summary</div>
                   <ul className="mt-3 space-y-2 text-sm leading-7 text-slate-600">
                     {trial.biomarkerRequirements.map((item) => (
-                      <li key={item}>• {item}</li>
+                      <li key={item}>- {item}</li>
                     ))}
                     {trial.priorTherapyRequirements.map((item) => (
-                      <li key={item}>• {item}</li>
+                      <li key={item}>- {item}</li>
                     ))}
                   </ul>
                 </div>
@@ -166,7 +166,7 @@ export function TrialDetailsDrawer({
                   <div className="text-sm font-medium text-slate-900">Exclusion summary</div>
                   <ul className="mt-3 space-y-2 text-sm leading-7 text-slate-600">
                     {trial.majorExclusions.map((item) => (
-                      <li key={item}>• {item}</li>
+                      <li key={item}>- {item}</li>
                     ))}
                   </ul>
                 </div>
